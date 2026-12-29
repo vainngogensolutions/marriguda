@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+server/src/generated/prisma/
+*.tsbuildinfo
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Local Netlify folder
+.netlify
