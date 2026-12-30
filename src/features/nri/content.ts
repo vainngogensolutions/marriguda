@@ -17,9 +17,15 @@ export type NriContributor = {
   id: string;
   name: string;
   country: string;
+  location: string;
   profession: string;
   contributionArea: string;
   biography: readonly string[];
+  impactStats: readonly {
+    value: string;
+    label: string;
+  }[];
+  legacyLine: string;
   sections: readonly {
     title: string;
     points: readonly {
@@ -46,29 +52,47 @@ export const nriContributors: NriContributor[] = [
     id: 'madhu-reddy-gummakonda',
     name: 'Madhu Reddy Gummakonda',
     country: 'USA',
-    profession: 'Entrepreneur, real estate & philanthropist',
-    contributionArea: 'Marriguda roots, education, community welfare & Indian arts',
+    location: 'Marriguda, Telangana · Hartford, Connecticut',
+    profession: 'NRI philanthropist · humanitarian · education patron',
+    contributionArea: 'Education, rural development, humanitarian welfare & Indian arts',
     biography: [
-      'Madhu Reddy Gummakonda, also known as Madhusudhan Reddy, is a US-based Non-Resident Indian entrepreneur, real estate and philanthropist originally from Marriguda in Nalgonda district, Telangana.',
+      "Sri Madhu Reddy Gummakonda is an inspiring NRI philanthropist whose unwavering commitment to humanity, education and community development has made him a source of pride for Marriguda village, Nalgonda district, Telangana. Despite establishing his professional life in the United States, he has remained deeply connected to his native village. For over three decades, he has dedicated his resources towards improving the lives of disadvantaged children, empowering rural youth, supporting economically weaker families and preserving India's rich spiritual and cultural heritage",
     ],
+    impactStats: [
+      { value: '30+ years', label: 'of reported community service' },
+      { value: '44+ acres', label: 'in reported land donations' },
+      { value: '15 students', label: 'supported with annual education costs' },
+      { value: '$100,000', label: 'pledged for Indian music and dance' },
+    ],
+    legacyLine: 'Rooted in Marriguda. Reaching across the world. Dedicated to humanity.',
     sections: [
       {
-        title: 'Philanthropy & Rural Development in Telangana',
+        title: 'A Proud Son of Marriguda – A Lifetime of Selfless Seva',
         points: [
           {
-            title: 'Grama Bharathi & child welfare',
+            title: 'Education and child welfare',
             description:
-              'Grama Bharathi identifies him as a patron and credits him with donating more than 20 acres in Marriguda to support the organization and Acharya Nagarjuna Balura Awasam. The initiative provides shelter, food, education and agricultural learning for children from underprivileged backgrounds.',
+              'He reportedly donated approximately 20 acres to Grama Bharathi in Marriguda and contributed to a 400-square-yard residential facility. The work supports food, shelter, education and rehabilitation for orphaned and underprivileged children.',
           },
           {
-            title: 'Education & community support',
+            title: 'Opening doors for students',
             description:
-              'His community contributions include higher-education sponsorship for economically disadvantaged students, support for families in need, an ancestral home gifted to the local Gram Panchayat, and land donated to the Nalgonda Blind School.',
+              'His reported education support includes annual sponsorship for 15 schoolchildren, help for talented students pursuing higher education, encouragement for rural youth, and three acres donated for a degree college.',
           },
           {
-            title: 'Spiritual & heritage projects',
+            title: 'Village development and family support',
             description:
-              'In November 2026, he donated 20 acres in Mall, Telangana, for the planned Mayura Kshetram, an eco-friendly campus envisioned with a goshala, gurukula and organic farming. He is also supporting the construction of a Shiva temple in Marriguda.',
+              'He donated residential land for the Marriguda Gram Panchayat office and reportedly contributed an acre and construction support to Nalgonda Blind School in 1996. His housing assistance has reportedly reached up to ₹4.5 lakh for a deserving family.',
+          },
+          {
+            title: 'Spiritual and cultural heritage',
+            description:
+              'His reported land donation of approximately 20 acres to the Hare Krishna organization supports the planned Mayura Kshetram. He has also contributed towards the Shivalayam temple in Marriguda, helping sustain the village’s spiritual and cultural life.',
+          },
+          {
+            title: 'Indian arts on the world stage',
+            description:
+              'In December 2012, he established the Madhu Reddy Endowed Fund for Indian Music and Dance at Wesleyan University with a $100,000 pledge. The fund supports performances, academic initiatives and the university’s Navaratri Festival.',
           },
         ],
       },
