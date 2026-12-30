@@ -42,7 +42,6 @@ const socialLinks = [
 ];
 
 export function Footer() {
-  const year = new Date().getFullYear();
   return (
     <footer className="site-footer">
       <Reveal>
@@ -101,7 +100,10 @@ export function Footer() {
           </div>
           <div className="site-footer__bottom">
             <p>
-              © {year} Marriguda Village · <span lang="te">మర్రిగూడ</span>
+              © 2027 All Rights Reserved | Developed by{' '}
+              <a href="https://vainngogensolutions.com/" target="_blank" rel="noreferrer">
+                <strong>VA Innogen Solutions</strong>
+              </a>
             </p>
             <div>
               <Link to="/contact">Contact</Link>
